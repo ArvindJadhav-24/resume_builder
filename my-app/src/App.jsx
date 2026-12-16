@@ -66,7 +66,8 @@ const STOP_WORDS = new Set([
 ]);
 
 export default function App() {
-    const API_URL = 'http://localhost:5000/api';
+    const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+
 
   // --- AUTHENTICATION STATE ---
   const [token, setToken] = useState(() => localStorage.getItem('ats_jwt_token'));

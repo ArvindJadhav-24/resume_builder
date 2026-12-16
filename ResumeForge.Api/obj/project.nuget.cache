@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "9igolpQxuQs=",
+  "dgSpecHash": "yAi+oRQE4gQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\ASUS\\Desktop\\ResumeForge.Api\\ResumeForge.Api.csproj",
+  "projectFilePath": "C:\\Users\\ASUS\\Desktop\\ATS-Resume-Builder\\ResumeForge.Api\\ResumeForge.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ASUS\\.nuget\\packages\\humanizer.core\\3.0.10\\humanizer.core.3.0.10.nupkg.sha512",
     "C:\\Users\\ASUS\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\11.0.1\\microsoft.aspnetcore.authentication.jwtbearer.11.0.1.nupkg.sha512",
@@ -54,9 +54,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
-      "projectPath": "C:\\Users\\ASUS\\Desktop\\ResumeForge.Api\\ResumeForge.Api.csproj",
+      "projectPath": "C:\\Users\\ASUS\\Desktop\\ATS-Resume-Builder\\ResumeForge.Api\\ResumeForge.Api.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\ASUS\\Desktop\\ResumeForge.Api\\ResumeForge.Api.csproj",
+      "filePath": "C:\\Users\\ASUS\\Desktop\\ATS-Resume-Builder\\ResumeForge.Api\\ResumeForge.Api.csproj",
       "libraryId": "Microsoft.Bcl.Cryptography",
       "targetGraphs": [
         "net11.0"

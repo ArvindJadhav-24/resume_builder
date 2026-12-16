@@ -37,10 +37,11 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
 builder.Services.AddCors(opt =>
 {
     opt.AddPolicy("ReactClient", policy =>
-        policy.WithOrigins("http://localhost:5173")
+        policy.AllowAnyOrigin()
               .AllowAnyHeader()
               .AllowAnyMethod());
 });
+
 
 builder.Services.AddControllers();
 

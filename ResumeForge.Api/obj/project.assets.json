@@ -2257,11 +2257,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ASUS\\Desktop\\ResumeForge.Api\\ResumeForge.Api.csproj",
+      "projectUniqueName": "C:\\Users\\ASUS\\Desktop\\ATS-Resume-Builder\\ResumeForge.Api\\ResumeForge.Api.csproj",
       "projectName": "ResumeForge.Api",
-      "projectPath": "C:\\Users\\ASUS\\Desktop\\ResumeForge.Api\\ResumeForge.Api.csproj",
+      "projectPath": "C:\\Users\\ASUS\\Desktop\\ATS-Resume-Builder\\ResumeForge.Api\\ResumeForge.Api.csproj",
       "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ASUS\\Desktop\\ResumeForge.Api\\obj\\",
+      "outputPath": "C:\\Users\\ASUS\\Desktop\\ATS-Resume-Builder\\ResumeForge.Api\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
