@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@media print{
+  .no-print{
+    display: none !important;
+}
+.resume-sheet{
+  background-color: white;
+  color: black;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  margin: 20px;
+  page-break-inside: avoid;
+ }
+}
