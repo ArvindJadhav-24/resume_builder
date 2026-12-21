@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ResumeForge.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dde1acaae3bbde6ac2f9f67a50071fd7dc3b7f3c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+385867bcb492fc2f2320be6ef10217fabeb5e86a")]
 [assembly: System.Reflection.AssemblyProductAttribute("ResumeForge.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ResumeForge.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

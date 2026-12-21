@@ -172,6 +172,20 @@ export default function App() {
   const [fontStyle, setFontStyle] = useState('font-sans');
   const [strictBlack, setStrictBlack] = useState(true);
 
+  const downloadResumePdf = () => {
+    const originalTitle = document.title;
+    const safeName = resume.personal.name.trim().replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '');
+    document.title = safeName ? `${safeName}-Resume` : 'ATS-Resume';
+
+    const restoreTitle = () => {
+      document.title = originalTitle;
+      window.removeEventListener('afterprint', restoreTitle);
+    };
+
+    window.addEventListener('afterprint', restoreTitle);
+    window.print();
+  };
+
   const updatePersonal = (e) => {
     setResume({
       ...resume,
@@ -526,10 +540,11 @@ export default function App() {
                 Reset
               </button>
               <button
-                onClick={() => window.print()}
+                onClick={downloadResumePdf}
                 className="bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold px-4 py-2 rounded-lg shadow-sm cursor-pointer"
+                title="Opens the print dialog; choose Save as PDF and keep one-page A4 settings"
               >
-                Export ATS PDF
+                Download 1-Page PDF
               </button>
             </div>
           </div>
@@ -916,7 +931,7 @@ export default function App() {
         {/* RIGHT PANEL: ATS-OPTIMIZED SINGLE-COLUMN A4 PREVIEW */}
         <main className="w-full lg:w-[55%] p-6 lg:p-10 flex justify-center overflow-y-auto lg:max-h-[calc(100vh-52px)]">
           <div
-            className={`resume-sheet bg-white w-[210mm] min-h-[297mm] px-12 py-10 shadow-xl text-black ${fontStyle}`}
+            className={`resume-sheet bg-white w-[210mm] h-[297mm] overflow-hidden px-12 py-10 shadow-xl text-black ${fontStyle}`}
           >
             {/* Header */}
             <header className={`border-b-2 ${accentBorder} pb-3 mb-4 text-center`}>
